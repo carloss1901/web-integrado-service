@@ -113,7 +113,7 @@ $sqlPasswordSeguro = Read-Host "Ingrese la contraseña de SQL Server" -AsSecureS
 $env:DB_PASSWORD = [System.Net.NetworkCredential]::new("", $sqlPasswordSeguro).Password
 
 $env:JWT_SECRET = "SECRETO_JWT_SEGURO"
-$env:CORS_ALLOWED_ORIGINS = "http://localhost:5173"
+$env:CORS_ALLOWED_ORIGINS = "https://web-integrado-ui-sqlserver.vercel.app"
 $env:SPRING_PROFILES_ACTIVE = "prod"
 
 mvn spring-boot:run
